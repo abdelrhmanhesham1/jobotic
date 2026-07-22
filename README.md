@@ -4,6 +4,12 @@
 
 Jobotic is an AI-powered career platform: intelligent CV parsing, job-role matching, and mock interview practice with AI-generated feedback. This repository is an **honest showcase, not the full platform source** — see [What's In This Repo](#whats-in-this-repo) below for exactly what that means.
 
+## Why I Built This
+
+Job hunting is the one process where almost everyone is underprepared and almost no one gets honest feedback about why. You either don't hear back and have no idea what went wrong, or you get a rejection with zero explanation. I'd felt that gap myself, and building Jobotic was my team's answer to it: don't just match people to roles, actually help them practice for the interview and tell them, specifically, where their answer fell short.
+
+My two pieces of this — the résumé parser and the mock-interview evaluator — both exist to remove a specific kind of friction. The parser exists so a candidate doesn't have to manually re-type their own CV into yet another form; the interview practice exists so the first time someone hears a hard interview question isn't in the actual interview. Winning 1st place among ~300 teams told me the idea resonated, but the reason I still stand behind this repo today is narrower and more honest than that: I only kept what I could still verify runs, and I said plainly what's missing rather than let a trophy imply the whole platform ships in this folder.
+
 ## Project Overview
 
 Jobotic was a team graduation project for the Digital Egypt Pioneers Initiative (DEPI). The full platform — the production web app, the recommendation engine (TF-IDF/cosine candidate-job matching, Random Forest fit scoring), and the team's combined frontend — **is not available as source code**; it was built collaboratively and the complete codebase was never centrally version-controlled in a way that survived after the program ended.
